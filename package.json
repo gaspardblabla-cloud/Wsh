@@ -1,0 +1,17 @@
+{
+  "name": "swiftalk-imessage-jsui-v2-fix",
+  "version": "2.1.1",
+  "description": "Swiftalk iMessage with SQLite/WS and pure-JS UI (menu left, unread dots, settings, phone mode) \u2014 compact FIX",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "sqlite3": "^5.1.7",
+    "uuid": "^9.0.1",
+    "ws": "^8.18.0"
+  }
+}
